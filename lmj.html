@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> ARIVABILITY </title>
+        <link rel="stylesheet" href="App.css">        
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="icon" href="a10.png">
+        <!--unicons-->
+        <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+    </head>
+    <body>
+        <header>         
+              
+            <img src="a10.png" alt="logo" class="logo-img">          
+            <div class="logo"><h1>ARIVABILITY </h1></div>
+            
+            </div>
+            <ul class="navbar" >
+                <li>
+                    <a class="nav-nav1" href="#home" >HOME</a>
+                    <a class="nav-nav2" href="#content">CONTENT</a>
+                    <a class="nav-nav3" href="#aboutus">ABOUT US</a>
+                    <a class="nav-nav4" href="#contactus">CONTACT US</a>
+
+                </li>        
+            </ul>
+            <button class="nav-nav5" id="form-open" href="#" onclick="toggleModal()">LOGIN / SIGNUP</button>
+            <div class="menu">
+                <label for="chk1">
+                    <i class="fa fa-bars"></i>      
+                </label>
+            </div>        
+        </header> 
+      
+            <!--login form-->  
+            <!-- Login/Signup Modal -->
+             
+<div id="loginModal" class="modal">
+   
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <div class="form-container">
+        <div id="loginForm">
+          <h2 class="ls">Welcome Back!</h2>
+          <a class="log-1">EMAIL ID </a>
+          <input class="log-2" type="email" placeholder="Email" id="loginEmail" required />
+          <a class="log">PASSWORD </a>
+          <input class="log-2" type="password" placeholder="Password" id="loginPassword" required />
+          <button onclick="handleLogin()">Login</button>
+          <p>Don't have an account? <a href="#" onclick="toggleForm()">Sign Up</a></p>
+          <p><a href="#" onclick="openForgotPasswordModal()">Forgot Password?</a></p>
+        </div>
+        <div id="signupForm" style="display: none;">
+          <h2 class="ls">Sign Up</h2>
+          <a class="log-4">USERNAME </a>
+          <input class="log-2" type="text" placeholder="Username" id="signupUsername" required />
+          <a class="log-3">EMAIL ID </a>
+          <input class="log-2" type="email" placeholder="Email" id="signupEmail" required />
+          <a class="log-5">PASSWORD </a>
+          <input class="log-2" type="password" placeholder="Password" id="signupPassword" required />
+          <button  onclick="handleSignup()">Sign Up</button>
+          <p>Already have an account? <a href="#" onclick="toggleForm()">Login</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+                  
+                    
+        
+
+        <!--carousel-->
+       <!-- partial:index.partial.html -->
+       <div class="carousel-container" id="home">
+        <div class="carousel" id="carousel">
+            <div class="slide"><img src="a12.png" alt="Slide 1"><div class="text-overlay">"If you want to shine like a sun first burn like a sun"</div></div>
+            <div class="slide"><img src="a22.png" alt="Slide 2"><div class="text-overlay">"Cultivation of mind should be the ultimate aim of human existence"</div></div>
+            <div class="slide"><img src="a5.png" alt="Slide 3"><div class="text-overlay">"Education for service discipline for self-control <br> character for courage"</div></div>
+            <div class="slide"><img src="a3.png" alt="Slide 4"><div class="text-overlay">"The secret to life is not enjoyment but education through experience"</div></div>
+            <div class="slide"><img src="a4.png" alt="Slide 5"><div class="text-overlay">"Education is not the learning of facts but <br> the training of the mind to think"</div></div>
+        </div>
+        <button class="prev" onclick="prevSlide()">&#10094;</button>
+        <button class="next" onclick="nextSlide()">&#10095;</button>
+    </div>
+
+     
+     
+
+            <!--card-->
+            <div class="card-container">
+                <div class="card"><img src="c2.jpg" alt="Image 1"><h3>NPSC </h3><p>The NPSC (Nagaland Public Service Commission) exam is conducted in Nagaland to select eligible candidates for various administrative and civil service posts in the state. The exam consists of three stages: Prelims, Mains Exam, and a personal interview. For more detailed information, visit the official website of the commission at www.npsc.co.in <button class="c1" onclick="toggleModal()" >Attemt a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+                <div class="card"><img src="c31.jpg" alt="Image 2"><h3>SBI PO  </h3><p>SBI PO exam is a banking exam conducted by the State Bank of India to select candidates for the management cadre of the bank. The exam is a 3-tier process consisting of Prelims, Mains, and Group Discussion & Personal Interview round. The Prelims and Mains exams are online objective tests with different sections such as English, Reasoning, Quantitative Aptitude, Data Analysis, General Banking Awareness, and Computer Aptitude. The Mains exam also has a descriptive test on letter and essay writing.<button class="c1" onclick="toggleModal()" >Attent a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+                <div class="card"><img src="c4.jpg" alt="Image 3"><h3>VITMEE  </h3><p>VITMEE or Vellore Institute of Technology Masters Entrance Examination is a university level exam managed by VIT (Vellore Institute of Technology). It is conducted every year for admission to postgraduate programmes like M.Tech, Integrated M.Tech programmes, MCA, MBA, LLM, M.Des (Industrial Design), MSW, M.Sc. programmes, Integrated M.Sc. programmes, and research programmes. The exam is conducted for admission to postgraduate M.Tech/MCA courses offered at the VIT campuses in Andhra Pradesh, Bhopal, Chennai, and Vellore.<button class="c1" onclick="toggleModal()" >Attent a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+                <div class="card"><img src="c5.jpg" alt="Image 4"><h3>VITEEE  </h3><p>VITEEE, or VIT Engineering Entrance Examination, is an annual computer-based test for admission to undergraduate engineering programs at VIT University in India. The examination assesses candidates in Physics, Chemistry, Mathematics or Biology, and English. The test is designed to assess the eligibility of candidates seeking admission to the engineering course. The examination is highly competitive, with a vast number of candidates appearing<button class="c1" onclick="toggleModal()" >Attent a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+                <div class="card"><img src="c6.jpg" alt="Image 5"><h3>UPSC EXAM  </h3><p>UPSC stands for Union Public Service Commission. It is India’s central agency that conducts exams like Civil Services Exam (CSE) to recruit candidates into top government services like IAS (Indian Administrative Service), IPS (Indian Police Service), IFS (Indian Foreign Service), etc.. The exam is conducted in two phases, namely UPSC Prelims and UPSC Mains. The prelims exam comprises objective-type questions, while the questions asked in mains need descriptive and essay-type answering<button class="c1" onclick="toggleModal()" >Attent a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+                <div class="card"><img src="c7.jpg" alt="Image 6"><h3>TNEA EXAMS </h3><p>The TNEA (Tamil Nadu Engineering Admissions) examination is conducted for aspirants who want to get admitted to engineering courses at various colleges in Tamil Nadu. Successful candidates will be eligible for admission in BE and B.Tech courses. The exam is for admissions to undergraduate engineering courses at several universities and institutions in the state.<button class="c1" onclick="toggleModal()" >Attent a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+                <div class="card"><img src="c8.jpg" alt="Image 7"><h3>TNPSC EXAM   </h3><p>TNPSC exams are the selection process for various services under the Tamil Nadu Public Service Commission. The exams are conducted in three stages: preliminary, mains, and interview. The preliminary exam is a written test with objective questions, the mains exam is a written test with essay type questions, and the interview is an oral test to assess the personality and suitability of the candidates. The exam patterns vary according to the Groups of the TNPSC Recruitment<button class="c1" onclick="toggleModal()" >Attent a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+                <div class="card"><img src="c9.jpg" alt="Image 8"><h3>TANCET       </h3><p>TANCET is the Tamil Nadu Common Entrance Test. It is conducted annually by the Government of Tamil Nadu for admission to MCA, MBA, MTech, ME, M.Arch, and MPlan courses. The exam is conducted by Anna University. Through the TANCET exam, candidates are eligible to take admission in PG programs in more than 200 colleges in Tamil Nadu<button class="c1" onclick="toggleModal()" >Attent a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+                <div class="card hidden"><img src="c10.jpg" alt="Image 9"><h3>SAT EXAM </h3><p>The SAT is a college entrance exam administered by the College Board. It evaluates prospective college students' math, reading, and writing skills. The exam is timed and consists of multiple-choice questions. Starting in 2024, the SAT will go digital, cut the number of questions, and take just two hours<button class="c1" onclick="toggleModal()" >Attent a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+                <div class="card hidden"><img src="c11.jpg" alt="Image 10"><h3>NEST</h3><p>The National Entrance Screening Test (NEST) is an annual college entrance examination in India. It is a compulsory online/computer based test for admission to the five year Integrated MSc programme in Biology, Chemistry, Mathematics, and Physics. The test is conducted for admission into the National Institute of Science Education and Research, Bhubaneswar (NISER) and the Center for Excellence in Basic Sciences (UM-DAE CEBS), Mumbai.<button class="c1" onclick="toggleModal()" >Attent a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+                <div class="card hidden"><img src="c12.jpg" alt="Image 11"><h3>.JEE-MAIN / ADVANCED </h3><p>The Joint Entrance Examination (JEE) is an engineering entrance assessment conducted for admission to various engineering colleges in India. It is constituted by two different examinations: the JEE-Main and the JEE-Advanced. JEE is conducted by the National Testing Agency (NTA) and involves two types of tests, JEE Main and JEE Advanced.<button class="c1" onclick="toggleModal()" >Attent a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+                <div class="card hidden"><img src="c13.jpg" alt="Image 12"><h3>GATE</h3><p>The Graduate Aptitude Test in Engineering, or GATE, is a national-level entrance examination for admission to Masters in Technology (MTech) and direct PhD programs at Indian Institutes of Technology (IITs), National Institutes of Technology (NITs), Indian Institutes of Information Technology (IIITs), and other institutes/universities across India.<button class="c1" onclick="toggleModal()" >Attent a Quiz </button></p><button class="read-more" onclick="toggleReadMore(this)">Read More</button></div>
+            </div>
+            <button class="show-more-btn" onclick="showMore()">Show More</button>
+           
+            
+            <!--CONTENT-->
+          <div class="cont" id="content">
+            <div class="container">
+                <h2 class="cont-h2">CONTENT</h2>
+                
+        
+                <div class="content">
+                    <img src="b1.png" alt="Books" class="image">
+                    <p class="text">
+                        A paragraph is a series of sentences that are organized and coherent, and all are related to a single topic. 
+                        Almost every piece of writing you do that is longer than a few sentences should be organized into paragraphs. 
+                        This is because paragraphs show a reader where the subdivisions of an essay begin and end, 
+                        and thus help the reader see the organization of the essay and grasp its main points.
+                    </p>
+                </div>
+        
+                <div class="button-container">
+                    <button class="btn" onclick="toggleModal()">REGISTER TO ATTEND QUIZ</button>
+                </div>
+            </div>
+           </div>
+
+           <!--about us-->
+           <div class="abus" id="aboutus">
+            <h2 class="title">ABOUT US</h2>
+
+            <div class="team-container">
+                <!-- Profile 1 -->
+                <div class="profile-card">
+                    <img src="https://png.pngtree.com/thumb_back/fh260/background/20230527/pngtree-an-animated-illustration-that-features-a-young-man-playing-a-game-image_2680953.jpg" alt="Profile">
+                    <div class="profile-text">
+                        <p>A paragraph is a series of sentences that are organized and coherent, and are all related to a single topic.</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- Profile 2 -->
+                 <div class="ab-js76">
+                <div class="profile-card">
+                    <img src="https://png.pngtree.com/background/20230616/original/pngtree-an-instagram-image-of-man-wearing-headphones-and-a-purple-hat-picture-image_3622160.jpg" alt="Profile">
+                    <div class="profile-text">
+                        <p>A paragraph is a series of sentences that are organized and coherent, and are all related to a single topic.</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                 </div>
+        
+                <!-- Profile 3 -->
+                <div class="profile-card">
+                    <img src="https://images.mybrandnewlogo.com/inspiration/7f0e72fed6f03fd4cf31641488d1fb1d9ab5166d0-480x360-center.jpg" alt="Profile">
+                    <div class="profile-text">
+                        <p>A paragraph is a series of sentences that are organized and coherent, and are all related to a single topic.</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+           </div>
+
+           <!--CONTACT US-->
+           <div class="fbf" id="contactus">
+            <h2 class="title">CONTACT US</h2>
+            <div class="contact-container">
+                <img src="a10.png" alt="Profile" class="profile-image">
+                <div class="contact-details">
+                    <p><i class="fab fa-instagram"></i> <a href="#">www.instagram.com</a></p>
+                    <p><i class="fab fa-linkedin"></i> <a href="#">www.linkedin.com</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="#">xxxyyyzzz273@gmail.com</a></p>
+                </div>
+            </div>
+        
+            <!-- Feedback Section -->
+            <h2 class="title">FEEDBACK</h2>
+            <div class="feedback-container">
+                <form id="feedbackForm">
+                    <div class="input-group">
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" placeholder="ENTER YOUR EMAIL..." required>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="feedback" placeholder="ENTER YOUR FEEDBACK TO IMPROVE SERVICE TO YOU..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">SUBMIT</button>
+                </form>
+            </div>
+        
+            <!-- Footer -->
+            <div class="footer">
+                Copyright © 2025 ARIVABILITY LIMITED
+            </div>
+        
+           </div>
+        </section>
+        <script src="App.js"></script>
+        
+    </body>
+</html> 

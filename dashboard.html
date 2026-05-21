@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ARIVABILITY</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="a10.png">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <img src="a10.png" alt="logo" class="logo-img">  
+    <div class="logo"> ARIVABILITY</div>
+    <nav>  
+      <a href="lmj.html">HOME</a>
+      <a href="#">LEADERBOARD</a>
+      <div class="profile-icon" onclick="toggleProfile()">👤</div>
+    </nav>
+  </header>
+
+  <!-- Profile Panel -->
+  <aside id="profilePanel" class="profile-panel">
+    <div class="sidebar">
+      <div class="profile-pic"></div>
+      <div class="username" id="username-display">Hi, <b>Username!</b></div>
+      <div class="email" id="user-email">Loading...</div> <!-- Email will be dynamically updated -->
+  
+      <button class="btn" onclick="toggleSettings()">⚙ Settings</button>
+  
+      <!-- Editable Username Section -->
+      <div id="edit-section">
+        <input type="text" id="username-input" placeholder="Enter new name" />
+        <br />
+        <button onclick="saveUsername()">Save</button>
+      </div>
+  
+      <div class="points-circle" id="points-circle">+0</div>
+      <div class="points-label">Points</div>
+  
+      <button class="btn logout" onclick="logout()">Logout</button>
+    </div>
+  </aside>
+  
+
+  <!-- Main Content -->
+  <main>
+    <h1 class="welcome-text">Welcome to ARIVABILITY</h1>
+  </main>
+  <!-- Background Circles -->
+  <div class="circles-container">
+    <div class="circle red"></div>
+    <div class="circle red"></div>
+    <div class="circle red"></div>
+    <div class="circle red"></div>
+  </div>
+
+  <!-- Quiz Start Section -->
+  <div class="quiz-box">
+    <div class="quiz-message">Ready for Quiz</div>
+    <button onclick="startQuiz()">START QUIZ NOW!!</button>
+  </div>
+
+  <script src="lmj.js"></script>
+</body>
+</html>

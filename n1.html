@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARIVABILITY - Home</title>
+  <style>
+    body {
+      margin: 0;
+      background: #fff8dc;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      perspective: 1000px;
+    }
+
+    .score-container {
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .score {
+      font-size: 48px;
+      color: #8b0000;
+      animation: popIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
+    }
+
+    @keyframes popIn {
+      0% {
+        transform: scale(0);
+      }
+      50% {
+        transform: scale(1.2);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="score-container">
+    <h1>Welcome Back!</h1>
+    <div class="score" id="final-score"></div>
+  </div>
+
+  <script>
+    // Retrieve the score from localStorage
+    const finalScore = localStorage.getItem("finalScore");
+    const scoreElement = document.getElementById("final-score");
+
+    if (finalScore) {
+      scoreElement.textContent = `Your Score: ${finalScore}`;
+    } else {
+      scoreElement.textContent = "No score available.";
+    }
+  </script>
+</body>
+</html>

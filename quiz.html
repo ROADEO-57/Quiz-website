@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARIVABILITY</title>
+  <link rel="icon" href="a10.png">
+  <style>
+    body {
+      margin: 0;
+      background: linear-gradient(to bottom, #db1a1a, #0d0d0c);
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      width: auto;
+      align-items: center;
+      height: 100vh;
+      perspective: 1000px;
+      object-fit: fill;
+    }
+
+    .loading-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      animation: fadeOut 2s forwards;
+    }
+
+    .loading {
+      font-size: 24px;
+      color: #f0e902;
+      animation: rotate 2s infinite linear;
+    }
+
+    @keyframes rotate {
+      0% {
+        transform: rotateY(0deg);
+      }
+      100% {
+        transform: rotateY(360deg);
+      }
+    }
+
+    @keyframes fadeOut {
+      0% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 0;
+        visibility: hidden;
+      }
+    }
+
+    .quiz-container {
+      display: none;
+      background: #e0e0e0;
+      padding: 40px 32px 32px 32px;
+      border-radius: 28px;
+      box-shadow: 0 0 30px #d2691e;
+      text-align: center;
+      animation: fadeIn 1s forwards;
+      width: 80%;
+      max-width: 800px;
+      max-height: 80vh;
+      box-shadow: 0 8px 32px rgba(44, 31, 36, 0.15);
+      overflow-y: auto;
+      padding-right: 8px; 
+    }
+
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
+    }
+
+    h1 {
+      color: #8b0000;
+    }
+
+    /* Round Label */
+.round-label {
+  position: relative;
+  display: inline-block;
+  background: #3d2b2b;
+  color: #ffe600;
+  padding: 10px 38px 10px 24px;
+  border-radius: 22px;
+  font-weight: bold;
+  font-size: 26px;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+  margin-top: 0;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(44, 31, 36, 0.12);
+  overflow: visible;
+  animation: popIn 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+@keyframes popIn {
+  0% { transform: scale(0.7); opacity: 0; }
+  80% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); }
+}
+.round-label .bubble {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.85;
+  animation: floatBubble 2.5s infinite alternate;
+}
+.round-label .bubble1 { width: 18px; height: 18px; left: -12px; top: -10px; background: #b9cd39; animation-delay: 0s; }
+.round-label .bubble2 { width: 12px; height: 12px; left: 20px; top: 32px; background: #e94e77; animation-delay: 0.3s; }
+.round-label .bubble3 { width: 14px; height: 14px; left: 40px; top: 36px; background: #d86be2; animation-delay: 0.6s; }
+.round-label .bubble4 { width: 18px; height: 18px; left: 65px; top: 30px; background: #4f7be7; animation-delay: 0.9s; }
+.round-label .bubble5 { width: 32px; height: 32px; left: 90px; top: 18px; background: #6ee7ef; opacity: 0.7; animation-delay: 1.2s; }
+@keyframes floatBubble {
+  0% { transform: translateY(0) scale(1);}
+  100% { transform: translateY(-8px) scale(1.1);}
+}
+
+    /* Timer */
+.timer {
+  display: inline-table;
+  margin-left: 24px;
+  margin-top: -700px;
+  background: #4ade80;
+  color: #fff;
+  padding: 8px 32px;
+  font-weight: bold;
+  font-size: 22px;
+  border-radius: 14px;
+  letter-spacing: 2px;
+  box-shadow: 0 2px 8px rgba(44, 31, 36, 0.10);
+  vertical-align: middle;
+}
+
+    /* Questions */
+.quiz-content {
+  margin-top: 24px;
+}
+
+    /* Question Box */
+.question-box {
+  background: #fff;
+  padding: 22px 18px;
+  border-radius: 16px;
+  margin-bottom: 22px;
+  box-shadow: 0 2px 8px rgba(44, 31, 36, 0.13);
+  text-align: left;
+  transition: box-shadow 0.2s;
+}
+.question-box:hover {
+  box-shadow: 0 6px 24px rgba(44, 31, 36, 0.18);
+}
+
+/* Question Text */
+.question-text {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Options */
+.options label {
+  display: block;
+  margin: 10px 0;
+  font-size: 16px;
+  cursor: pointer;
+  padding-left: 8px;
+  transition: background 0.2s;
+  border-radius: 8px;
+}
+.options label:hover {
+  background: #f6f6f6;
+}
+.options input[type="checkbox"] {
+  margin-right: 12px;
+  transform: scale(1.2);
+  accent-color: #3d2b2b;
+}
+
+/* Buttons */
+    .submit-btn, .next-btn {
+      background: #3d2b2b;
+      color: #ffe600;
+      border: none;
+      border-radius: 12px;
+      padding: 12px 32px;
+      font-size: 18px;
+      font-weight: bold;
+      margin: 18px 12px 0 0;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+      box-shadow: 0 2px 8px rgba(44, 31, 36, 0.10);
+    }
+
+    .submit-btn:hover, .next-btn:hover {
+      background: #ffe600;
+      color: #3d2b2b;
+    }
+
+    /* Result/Explanation */
+#result {
+  margin-top: 18px;
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 18px 16px;
+  font-size: 16px;
+  color: #222;
+  box-shadow: 0 2px 8px rgba(44, 31, 36, 0.07);
+}
+
+    /* Final Score */
+.final-score-container {
+  text-align: center;
+  padding: 40px 0;
+}
+.score-animation {
+  font-size: 48px;
+  color: #3d2b2b;
+  font-weight: bold;
+  margin: 18px 0;
+  animation: popIn 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+  </style>
+</head>
+<body>
+  <!-- Loading Animation -->
+  <div class="loading-container">
+    <div class="loading">Loading Quiz...</div>
+  </div>
+
+  <div class="round-label">
+  ROUND <span id="round-number">1</span>
+  <!-- bubbles here -->
+</div>
+<div class="timer" id="timer">02:00</div>
+  <!-- Quiz Container -->
+  <div class="quiz-container">
+    <h1>Quiz Time!</h1>
+    <div id="quiz-content">
+      <!-- Questions will be dynamically loaded here -->
+    </div>
+    <button class="submit-btn" id="submit-btn" style="display: none;">Submit</button>
+    <button class="next-btn" id="next-btn" style="display: none;">Next Round</button>
+    <div class="result" id="result"></div>
+  </div>
+
+  <script src="quiz.js"></script>
+</body>
+</html>

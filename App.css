@@ -1,0 +1,535 @@
+html {
+  scroll-behavior: smooth;
+}
+/* style.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #d9d9d9;
+  color: #333;
+}
+
+/* Header and Navbar */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #413535;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;  
+  z-index: 999;
+}
+
+.logo {
+  margin-left: -10px;
+}
+
+.logo-img {
+  height: 50px;
+  width: 50px;
+  margin-right: 10px;
+  border-radius: 120px;
+}
+
+.logo h1 {
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.navbar li {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin-right: -1000px;
+  margin-left: 700px;
+  
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #00bcd4;
+}
+
+.nav-nav5 {
+  background-color: #2831e7;
+  color: rgb(240, 233, 233);
+  padding: 10px 16px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  transition: background 0.3s;
+  margin-left: 1050px;
+}
+
+.nav-nav5:hover {
+  background-color: #4a4ab3;
+}
+
+/* Modal Styles login/signup */
+
+.bubbles {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background-color: blue;
+  border-radius: 50%;
+  animation: floatBubbles 1.5s ease-out forwards;
+}
+
+@keyframes floatBubbles {
+  0% { opacity: 1; transform: scale(1) translate(0, 0); }
+  100% { opacity: 0; transform: scale(2) translate(50px, -50px); }
+}
+
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  animation: changeBackground 10s infinite alternate;
+}
+@keyframes changeBackground {
+  0% {
+    background: #3f383f;
+  }
+  50% {
+    background: #599e9e;
+  }
+  100% {
+    background: #ba4f4f;
+  }
+}
+
+
+.modal-content {
+  background-image: linear-gradient(180deg, #FF8787,#5c5656);
+  
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 50px;
+  width: 400px;
+  height: 450px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(2, 2, 2, 0.2);
+}
+
+.log-1 {
+  color: #FFFDFD;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font:bold;
+  margin-right: 249px;
+}
+
+
+.ls {
+  color: white;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size : 35px;
+  margin-bottom: 50px;
+}
+
+.log {
+  color: #FFFDFD;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  
+  margin-right: 240px;
+}
+
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  
+  cursor: pointer;
+}
+
+.log-3 {
+  color: #FFFDFD;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font:bold;
+  margin-right: 249px;
+}
+
+.log-4 {
+  color: #FFFDFD;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font:bold;
+  margin-right: 235px;
+}
+
+.log-5 {
+  color: #FFFDFD;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font:bold;
+  margin-right: 235px;
+}
+
+
+
+.log-2{
+ border-radius: 50px;
+
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #CFE621;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+button:hover {
+  background-color: #b9c648;
+}
+
+p {
+  margin-top: 10px;
+}
+
+/* Carousel */
+.carousel-container {
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  margin: 30px 0;
+  
+}
+
+.carousel {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  background: url(a1.jpg);
+}
+
+.slide {
+  min-width: 100%;
+  position: relative;
+}
+
+.slide img {
+  width: 100%;
+  height: 400px;
+  object-fit: fill;  
+  width: 324px;
+  height: 226px;
+}
+
+.text-overlay {
+  position: absolute;
+  bottom: 20px;
+  left: 30px;
+  height: 120px;
+  margin-left: 100px;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  color: #fff;
+  font-size: 30px;
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  border-radius: 8px;
+  text-align: center;
+  width: 90%;
+}
+
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  color: white;
+  font-size: 30px;
+  border: none;
+  padding: 10px 16px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+}
+
+.prev {
+  left: 10px;
+}
+.next {
+  right: 10px;
+}
+
+/* Card Section */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  padding: 30px;
+}
+
+.card {
+  background-color: white ;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 300px;
+  position: relative;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: fill;
+}
+
+.card h3 {
+  margin: 15px;
+  font-size: 20px;
+}
+
+.card p {
+  margin: 0 15px 10px;
+  font-size: 14px;
+  max-height: 120px;
+  overflow: hidden;
+  position: relative;
+}
+
+.card button {
+  margin: 10px 15px;
+  background-color: #8b4141;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.card .read-more  {
+  background: #0635dd;
+  margin-top: 0;
+}
+
+
+
+.hidden {
+  display: none;
+}
+
+.show-more-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 18px;
+  background: #673ab7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* CONTENT Section */
+.cont {
+  background-color: #d9d9d9;
+  padding: 40px 20px;
+}
+
+.cont-h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.container .content {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.image {
+  width: 250px;
+  height: auto;
+}
+
+.text {
+  max-width: 600px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.button-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.btn {
+  background: #ff9800;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* About Us */
+.abus {
+  background: #d9d9d9;
+  padding: 50px 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  text-align: center;
+  padding: 20px;
+}
+
+.profile-card img {
+  width: 200px;
+  height: 200px;
+  object-fit: fill;
+  border-radius: 120px;
+}
+
+.profile-text p {
+  margin: 15px 0;
+}
+
+.social-icons a {
+  margin: 0 8px;
+  font-size: 18px;
+  color: #555;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00796b;
+}
+
+/* Contact Us and Feedback */
+.fbf {
+  background-color: #d9d9d9;
+  padding: 40px 20px;
+}
+
+.contact-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.profile-image {
+  width: 100px;
+  height: auto;
+  border-radius: 120px;
+}
+
+.contact-details p {
+  margin: 8px 0;
+}
+
+.contact-details a {
+  color: #000;
+  text-decoration: none;
+}
+
+.feedback-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+
+.submit-btn {
+  display: block;
+  width: 100%;
+  background-color: #009688;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 30px;
+  padding: 15px 0;
+  background: #000;
+  color: white;
+  font-size: 14px;
+}
